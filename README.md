@@ -1,5 +1,9 @@
 # Stop Motion Loop Storyboard Skill for Grok
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A stop motion loop storyboard skill for Grok that storyboards seamless stop-motion loops with timing and loop-point design.
 
 This stop motion loop storyboard is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable stop motion loop storyboard workflow instead of improvising each time.
